@@ -10,8 +10,11 @@ I'm a second-semester Freshman at **George Mason University** undergoing a **B.S
 
 ### 👨‍💻 Actively working on 
 -Strengthening Python & Linux skills, as well as security-based projects
-
+-Command line skills
+-CTF challenges (current focus categories): web exploitation, forensics, OSINT
 -Preparation for upcoming CCI Cyber Drone Competition (CSDC 2027; April 3rd)
+-Health-based home lab (Expected: December 2026)
+-Expanding my network through technical workshops in DC and on-campus events (NICT x MITRE event: December 2026)
 
 ### 🌴 Outside of Cybersecurity 
 -Jiu Jitsu competitor, Traveling, meeting new people, learning new hobbies
